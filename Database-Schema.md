@@ -15,11 +15,13 @@
 -------------|-------------|--------------|
 | project Id    |  int        | p_key, not null, indexed        |
 |user Id    |  int        | f_key, not null, indexed        |
+|category Id    |  int        | f_key, optional       |
 | title    |  string        | not null        |
 | body    |  text        | not null        |
 | thumbnail url    |  string        | not null        |
 * indexed on project id
 * belongs to user
+* optional category
 
 
 # Photos
@@ -47,4 +49,11 @@
 | project Id    |  int        | f_key, not null        |
 | comment title    |  string        | not null       |
 | comment body    |  body        | not null    |
+
+# Category
+|column name | column type |  description |
+-------------|-------------|--------------|
+| category Id    |  int        | p_key, not null, indexed        |
+| category title    |  string        | not null, unique       |
+| category photo url    |  string        |  not null        |
 
