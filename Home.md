@@ -1,7 +1,7 @@
 **# Pages**
 
 * [MVP List](https://github.com/ahl2e/Buildable/wiki/MVP-List)
-* Database Schema
+* [Database Schema](https://github.com/ahl2e/Buildable/wiki/Database-Schema)
 * Sample State
 * Frontend Routes and Components
 * Backend Routes
