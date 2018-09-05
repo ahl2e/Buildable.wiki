@@ -23,5 +23,28 @@
 
 
 # Photos
+|column name | column type |  description |
+-------------|-------------|--------------|
+| photo Id    |  int        | p_key, not null, indexed        |
+| photo url    |  string       |  not null        |
+| user Id    |  int        | f_key, not null       |
+* indexed on photo id
+* belongs to project
+
+# Videos
+|column name | column type |  description |
+-------------|-------------|--------------|
+| video Id    |  int        | p_key, not null, indexed        |
+| video url    |  string       |  not null        |
+| user Id    |  int        | f_key, not null       |
+* indexed on video id
+* belongs to project
+
 # Comments
+|column name | column type |  description |
+-------------|-------------|--------------|
+| comment Id    |  int        | p_key, not null, indexed        |
+| project Id    |  int        | f_key, not null        |
+| comment title    |  string        | not null       |
+| comment body    |  body        | not null    |
 
