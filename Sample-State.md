@@ -13,6 +13,7 @@ Sample State
         username: "bobvilla26",
         photo_url: flickr.com/3729
       },
+
     }
 
     projects:{
@@ -79,4 +80,7 @@ Sample State
       category_photo_url: 'faker_gem.photo_url'r
     }
   }
+ errors:{
+  
+ }
 }
