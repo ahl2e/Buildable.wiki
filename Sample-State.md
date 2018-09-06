@@ -57,5 +57,26 @@ Sample State
         user_id: 2
       }
     }
+
+    comments: {
+      1:{
+        comment_id: 2
+        project_id:1
+        comment_title: "This looks stupid"
+        comment_body: "Why did you make this?"
+      }
+      1:{
+        comment_id: 3
+        project_id:1
+        comment_title: "The Moon Landing was fake!!!"
+        comment_body: "Check out my SoundCloud"
+      }
+    }
+
+    category: {
+      category_id: 4
+      category_title: "In the Shop"
+      category_photo_url: 'faker_gem.photo_url'r
+    }
   }
 }
