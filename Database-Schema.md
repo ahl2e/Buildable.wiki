@@ -56,8 +56,9 @@
 -------------|-------------|--------------|
 | Id    |  int        | p_key, not null, indexed        |
 | project Id    |  int        | f_key, not null        |
-| comment title    |  string        | not null       |
+| commentable Id    |  string        | not null       |
 | comment body    |  body        | not null    |
+*polymorphic for projects or steps
 
 # Category
 |column name | column type |  description |
