@@ -7,7 +7,7 @@
 | password digest   |  string     | not null       |
 | email    |  string       | unique       |
 | created    |  date        | date object        |
-* indexed on user Id and session token
+* indexed on Id and session token
 * has many projects
 
 # Projects
@@ -19,19 +19,28 @@
 | title    |  string        | not null        |
 | body    |  text        | not null        |
 | thumbnail url    |  string        | not null        |
-* indexed on project id
+* indexed on id
 * belongs to user
+* has many steps
 * optional category
 
+# Steps
+|column name | column type |  description |
+-------------|-------------|--------------|
+|Id |int |p_key, not null, indexed |
+|project id| int |f_key, not null |
+|step_heading | string| not null|
+* belongs to project
+*has many photos
 
 # Photos
 |column name | column type |  description |
 -------------|-------------|--------------|
 | Id    |  int        | p_key, not null, indexed        |
 | photo url    |  string       |  not null        |
-| user Id    |  int        | f_key, not null       |
-* indexed on photo id
-* belongs to project
+| step Id    |  int        | f_key, not null       |
+* indexed on id
+* belongs to step
 
 # Videos
 |column name | column type |  description |
@@ -39,7 +48,7 @@
 | Id    |  int        | p_key, not null, indexed        |
 | video url    |  string       |  not null        |
 | user Id    |  int        | f_key, not null       |
-* indexed on video id
+* indexed on Id
 * belongs to project
 
 # Comments
