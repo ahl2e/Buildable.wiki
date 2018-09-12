@@ -2,6 +2,7 @@ Sample State
 
 {
   entities:{
+
     users:{
       1: {
         id: 1,
@@ -83,4 +84,8 @@ Sample State
  errors:{
   
  }
+
+ session:{
+     id: null
+}
 }
