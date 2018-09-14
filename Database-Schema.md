@@ -18,7 +18,7 @@
 |category Id    |  int        | f_key, optional       |
 | title    |  string        | not null        |
 | body    |  text        | not null        |
-| thumbnail url    |  string        | not null        |
+| thumbnail_url_id    |  int        | not null        |
 * indexed on id
 * belongs to user
 * has many steps
